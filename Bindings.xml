@@ -1,0 +1,8 @@
+<Bindings>
+  <Binding name="ABICHARACTERLIST" category="AbiCharacterList">
+    ABICHARACTERLIST_TOGGLE_WINDOW()
+  </Binding>
+  <Binding name="ABICHARACTERLISTVAULT" category="AbiCharacterList">
+    ABICHARACTERLIST_TOGGLE_VAULT()
+  </Binding>
+</Bindings>
